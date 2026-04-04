@@ -1,0 +1,854 @@
+body {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   overflow-x: hidden;
+}
+
+.navbar p:hover{
+color: none;
+}
+
+.cardimg {
+   height: 110px;
+   width: 140px;
+}
+
+.imgtxt {
+   text-align: center;
+}
+
+/****************************** pillow font styling ******************/
+
+#heading {
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/***************************** Card layout  *************************/
+
+#cardtxt1 {
+   background-image: url(img/whitebg.png);
+   height: 385px;
+   width: 355px;
+   padding: 20px;
+   box-shadow: 0px 0px 5px;
+}
+
+#cardtxt2 {
+   background-image: url(img/whitebg.png);
+   height: 385px;
+   width: 355px;
+   padding: 20px;
+   box-shadow: 0px 0px 5px;
+}
+
+#cardtxt3 {
+   background-image: url(img/whitebg.png);
+   height: 385px;
+   width: 355px;
+   padding: 20px;
+   box-shadow: 0px 0px 5px;
+}
+
+#cardtxt4 {
+   background-image: url(img/whitebg.png);
+   height: 385px;
+   width: 355px;
+   padding: 20px;
+   box-shadow: 0px 0px 5px;
+
+}
+
+/**************************** color box 1 *************************/
+
+.colorbox1 {
+   display: flex;
+   flex-wrap: wrap;
+   margin-top: 10px;
+
+}
+
+.color1 {
+   height: 25px;
+   width: 25px;
+   background-color: red;
+   border-radius: 3px;
+}
+
+.color2 {
+   height: 25px;
+   width: 25px;
+   background-color: black;
+   border-radius: 3px;
+}
+
+.color3 {
+   height: 25px;
+   width: 25px;
+   background-color: chartreuse;
+   border-radius: 3px;
+}
+
+.color4 {
+   height: 25px;
+   width: 25px;
+   background-color: cornflowerblue;
+   border-radius: 3px;
+}
+
+.color5 {
+   height: 25px;
+   width: 25px;
+   background-color: mistyrose;
+   border-radius: 3px;
+}
+
+.color6 {
+   height: 25px;
+   width: 25px;
+   background-color: violet;
+   border-radius: 3px;
+}
+
+.color7 {
+   height: 25px;
+   width: 25px;
+   background-color: crimson;
+   border-radius: 3px;
+}
+
+/***************************** color box2 ***********************/
+
+.colorbox2 {
+   display: flex;
+   flex-wrap: wrap;
+   margin-top: 10px;
+   border-radius: 3px;
+}
+
+.color8 {
+   height: 25px;
+   width: 25px;
+   background-color: rgb(58, 15, 102);
+   border-radius: 3px;
+}
+
+.color9 {
+   height: 25px;
+   width: 25px;
+   background-color: rgb(5, 107, 13);
+   border-radius: 3px;
+}
+
+.color10 {
+   height: 25px;
+   width: 25px;
+   background-color: blue;
+   border-radius: 3px;
+}
+
+.color11 {
+   height: 25px;
+   width: 25px;
+   background-color: navy;
+   border-radius: 3px;
+}
+
+.color12 {
+   height: 25px;
+   width: 25px;
+   background-color: gray;
+   border-radius: 3px;
+}
+
+.color13 {
+   height: 25px;
+   width: 25px;
+   background-color: purple;
+   border-radius: 3px;
+}
+
+.color14 {
+   height: 25px;
+   width: 25px;
+   background-color: coral;
+   border-radius: 3px;
+}
+
+/***************************** color box hover  *****************/
+
+.color1:hover {
+   border: 1px solid black;
+}
+
+.color2:hover {
+   border: 1px solid black;
+}
+
+.color3:hover {
+   border: 1px solid black;
+}
+
+.color4:hover {
+   border: 1px solid black;
+}
+
+.color5:hover {
+   border: 1px solid black;
+}
+
+.color6:hover {
+   border: 1px solid black;
+}
+
+.color7:hover {
+   border: 1px solid black;
+}
+
+.color8:hover {
+   border: 1px solid black;
+}
+
+.color9:hover {
+   border: 1px solid black;
+}
+
+.color10:hover {
+   border: 1px solid black;
+}
+
+.color11:hover {
+   border: 1px solid black;
+}
+
+.color12:hover {
+   border: 1px solid black;
+}
+
+.color13:hover {
+   border: 1px solid black;
+}
+
+.color14:hover {
+   border: 1px solid black;
+}
+
+/********************************** filter part hover ****************************/
+
+.filter p:hover{
+   color: red;
+}
+
+.filter label:hover{
+   color:red;
+}
+
+/*********************************** all card(pages) txt hover ****************************/
+
+.card p:hover{
+   color: red;
+}
+
+
+/********************************** Pillow styling part (FIRST ROW) ****************************/
+
+.filter {
+   width: 20%;
+   border-right: 2px solid black;
+   padding: 10px;
+}
+
+.main-card2 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+.content {
+   width: 80%;
+}
+
+.container1 {
+   justify-content: center;
+   align-items: center;
+
+}
+
+.container2 {
+   display: flex;
+}
+
+/********************************** Laptop styling part ****************************/
+
+.container3 {
+   display: flex;
+}
+
+.main-card3 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+
+}
+
+
+
+/********************************** bed styling part ****************************/
+
+.container4 {
+   display: flex;
+}
+
+.main-card4 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Showpiece styling part ****************************/
+.container5 {
+   display: flex;
+}
+
+.main-card5 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** idol styling part ****************************/
+.container6 {
+   display: flex;
+}
+
+.main-card6 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** stationary styling part ****************************/
+.container7 {
+   display: flex;
+}
+
+.main-card7 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+#stationaryimg {
+   height: 240px;
+   width: 280px;
+}
+
+/********************************** lamp styling part ****************************/
+.container8 {
+   display: flex;
+}
+
+.main-card8 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+#lampimg {
+   height: 250px;
+   width: 287px;
+}
+
+/********************************** Refrigarator styling part ****************************/
+
+.container9 {
+   display: flex;
+}
+
+.main-card9 {
+   display: grid;
+   grid-template-columns: auto auto;
+}
+
+#refrigaratorimg {
+   height: 280px;
+   width: 120px;
+}
+
+/********************************** washing machine styling part ****************************/
+.container10 {
+   display: flex;
+}
+
+.main-card10 {
+   display: grid;
+   grid-template-columns: auto auto;
+}
+
+/********************************** AC styling part ****************************/
+.container11 {
+   display: flex;
+}
+
+.main-card11 {
+   display: grid;
+   grid-template-columns: auto auto auto;
+}
+
+#acimg {
+   height: 130px;
+   width: 390px;
+}
+
+/********************************** Microwave styling part ****************************/
+.container12 {
+   display: flex;
+}
+
+.main-card12 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+#microwaveimg {
+   height: 150px;
+   width: 280px;
+}
+
+/********************************** Sofa styling part ****************************/
+.container13 {
+   display: flex;
+}
+
+.main-card13 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** mat styling part ****************************/
+.container14 {
+   display: flex;
+}
+
+.main-card14 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** cleaning styling part ****************************/
+.container15 {
+   display: flex;
+}
+
+.main-card15 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+#cleaningimg {
+   height: 250px;
+   width: 200px;
+}
+
+/********************************** Helmet styling part ****************************/
+.container16 {
+   display: flex;
+}
+
+.main-card16 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+#helmetimg {
+   height: 220px;
+   width: 250px;
+}
+
+/********************************** Scotch styling part ****************************/
+.container17 {
+   display: flex;
+}
+
+.main-card17 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Shower styling part (SECOND ROW) ****************************/
+.container18 {
+   display: flex;
+}
+
+.main-card18 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Toolkit styling part ****************************/
+.container19 {
+   display: flex;
+}
+
+.main-card19 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Wallpaper styling part ****************************/
+.container20 {
+   display: flex;
+}
+
+.main-card20 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Bedsheet styling part ****************************/
+.container21 {
+   display: flex;
+}
+
+.main-card21 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Boult styling part ****************************/
+.container22 {
+   display: flex;
+}
+
+.main-card22 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Noise styling part ****************************/
+.container23 {
+   display: flex;
+}
+
+.main-card23 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Zebronics styling part ****************************/
+.container24 {
+   display: flex;
+}
+
+.main-card24 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Boat styling part ****************************/
+.container25 {
+   display: flex;
+}
+
+.main-card25 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Curtains styling part ****************************/
+.container26 {
+   display: flex;
+}
+
+.main-card26 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Table styling part ****************************/
+.container27 {
+   display: flex;
+}
+
+.main-card27 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Item styling part ****************************/
+.container28 {
+   display: flex;
+}
+
+.main-card28 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Lightning styling part ****************************/
+.container29 {
+   display: flex;
+}
+
+.main-card29 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Motor styling part ****************************/
+.container30 {
+   display: flex;
+}
+
+.main-card30 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Motor styling part ****************************/
+.container31 {
+   display: flex;
+}
+
+.main-card31 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** toys styling part ****************************/
+.container32 {
+   display: flex;
+}
+
+.main-card32 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+/********************************** Lunch styling part ****************************/
+.container33 {
+   display: flex;
+}
+
+.main-card33 {
+   display: grid;
+   grid-template-columns: auto auto auto auto;
+}
+
+
+/********************* carousal **************************/
+.carousel-container {
+   position: relative;
+   background: white;
+   padding: 30px;
+   border-radius: 4px;
+   overflow: hidden;
+
+}
+
+.carousel2 {
+   display: flex;
+   gap: 20px;
+   overflow-x: auto;
+}
+
+.carousel2::-webkit-scrollbar {
+   display: none;
+}
+
+.item {
+   min-width: 160px;
+   height: 190px;
+   background: #fff;
+   border-radius: 6px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.item img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   border-radius: 6px;
+}
+
+.nav {
+   position: absolute;
+   top: 50%;
+   transform: translateY(-50%);
+   background: white;
+   border: none;
+   font-size: 30px;
+   cursor: pointer;
+   width: 40px;
+   height: 90px;
+   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.left {
+   left: 0;
+}
+
+.right {
+   right: 0;
+}
+
+/******************* back-to-top button **********************/
+.back-to-top {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background: rgb(47, 81, 106);
+   height: 50px;
+}
+
+.back-to-top:hover {
+   background: rgb(72, 87, 103);
+}
+
+html {
+   scroll-behavior: auto;
+}
+
+.back-to-top a {
+   text-decoration: none;
+   font-size: 15px;
+   color: white;
+
+}
+
+
+
+
+/****************** footer styling ************************/
+
+.footer {
+   background: #232F3E;
+   padding: 50px 0;
+   color: white;
+}
+
+.footer p:hover {
+   color: white;
+   text-decoration: underline;
+   cursor: pointer;
+}
+
+.footer-container {
+   display: flex;
+   justify-content: space-around;
+   width: 70%;
+   margin: auto;
+
+}
+
+.footer p {
+   margin: 4px 0;
+}
+
+/********************** lang footer **********************/
+.footer-middle {
+   background: #232F3E;
+   height: 15vh;
+   border-top: 1px solid #3a4553;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 30px;
+   padding: 20px;
+}
+
+.footer-logo img {
+   width: 80px;
+}
+
+.footer-options {
+   display: flex;
+   gap: 15px;
+}
+
+.option {
+   border: 1px solid #848688;
+   color: white;
+   padding: 6px 18px;
+   font-size: 14px;
+   border-radius: 3px;
+}
+
+/******************************** last footer **************************/
+.footer-container2 {
+   display: flex;
+   justify-content: space-around;
+   align-items: start;
+   width: 70%;
+}
+
+.footer2 {
+   background: #131A22;
+   padding: 30px 0;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 14px;
+   color: white;
+
+}
+
+.footer2 p:hover {
+   color: white;
+   text-decoration: underline;
+}
+
+/****************** first navbar **********************/
+.container-fluid {
+   background: #131A22;
+   color: white;
+   padding: 2px 0;
+   margin-top: -8px;
+   margin-bottom: -10px;
+}
+
+.nav-item {
+   color: white;
+}
+
+/***************************** card 1st (pillow) styling part ***********************/
+
+.cont1 {
+   display: flex;
+   justify-content: space-between;
+   align-items: start;
+   padding: 80px;
+   column-gap: 30px;
+}
+
+.cont1 p:hover{
+color: black;
+}
+
+.cashback{
+display: flex;
+column-gap: 10px;
+
+}
+
+.bttn1 {
+  display: grid;
+ row-gap: 10px;
+}
+
+.ctnt1 .card-body {
+   padding: 8px;
+}
+
+/******************************** limited time deal *******************************/
+.limited {
+   background-color: red;
+   padding: 5px 8px;
+   color: white;
+}
+
+/****************************** left card styling ********************************/
+.join{
+   color: rgb(26, 94, 120);
+}
+.join:hover{
+   text-decoration: underline;
+   color: rgb(26, 94, 120);
+}
+
